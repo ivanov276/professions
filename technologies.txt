@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Технологии</title>
+
+<style>
+:root{
+    --blue:#0f172a;
+    --light-blue:#3b82f6;
+    --orange:#f97316;
+    --bg:#f1f5f9;
+}
+
+body{margin:0;font-family:Arial;background:var(--bg);}
+
+nav{background:var(--blue);padding:15px;}
+nav ul{display:flex;gap:20px;list-style:none;}
+nav a{color:white;text-decoration:none;}
+
+.container{width:90%;max-width:1100px;margin:auto;}
+
+.tech{
+    background:white;
+    padding:20px;
+    margin:20px 0;
+    border-left:5px solid var(--orange);
+}
+
+h1{text-align:center;margin-top:20px;}
+
+footer{
+    background:var(--blue);
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<ul>
+<li><a href="index.html">Начало</a></li>
+<li><a href="professions.html">Професии</a></li>
+<li><a href="technologies.html">Технологии</a></li>
+<li><a href="contacts.html">Контакти</a></li>
+</ul>
+</nav>
+
+<h1>Технологии на бъдещето</h1>
+
+<div class="container">
+
+<div class="tech">
+<h2>Изкуствен интелект</h2>
+<p>Основата на почти всички бъдещи професии.</p>
+</div>
+
+<div class="tech">
+<h2>Квантови компютри</h2>
+<p>Революция в изчислителната мощ.</p>
+</div>
+
+<div class="tech">
+<h2>Нанотехнологии</h2>
+<p>Работа на атомно ниво за медицина и индустрия.</p>
+</div>
+
+<div class="tech">
+<h2>Космически технологии</h2>
+<p>Разширяване на човечеството извън Земята.</p>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Технологии</p>
+</footer>
+
+</body>
+</html>
